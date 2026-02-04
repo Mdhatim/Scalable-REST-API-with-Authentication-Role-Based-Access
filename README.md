@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Primetride – Scalable REST API with Auth & Role-Based Access
 
 REST API with user registration/login (JWT), role-based access (user vs admin), and CRUD for **Tasks**. Includes a simple React frontend for testing.
